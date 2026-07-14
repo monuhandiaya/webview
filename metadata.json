@@ -1,0 +1,6 @@
+{
+  "name": "Gletra",
+  "description": "Modern Android WebView app for the Gletra eCommerce experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
